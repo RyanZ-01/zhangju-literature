@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="章句 · 模块化复习站：按课程、阶段和专题练习，查看解析与参考答案，支持离线复习；已收录外国文学、中国当代文学和语言学概论。">
+  <title>章句 · 复习站</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+  <div class="page-grain" aria-hidden="true"></div>
+
+  <header class="topbar">
+    <div class="topbar-inner">
+      <button class="brand" type="button" data-nav="home" aria-label="返回首页">
+        <span class="brand-seal">章句</span>
+        <span class="brand-text">
+          <strong id="brandTitle">章句</strong>
+          <small id="brandSub">期末复习站</small>
+        </span>
+      </button>
+      <div class="topbar-right">
+        <div class="subject-switch" id="subjectSwitch" role="tablist" aria-label="选择科目"></div>
+        <nav class="nav" aria-label="主导航">
+          <button type="button" class="nav-btn" data-nav="home">复习</button>
+          <button type="button" class="nav-btn" id="navMock" data-nav="mock" hidden>模拟卷</button>
+          <button type="button" class="nav-btn" data-nav="queue">待复习 <span class="nav-count" id="navQueueCount">0</span></button>
+          <button type="button" class="nav-btn" data-nav="browse">题库</button>
+          <button type="button" class="nav-btn" data-nav="about">说明</button>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <main id="app" class="app" tabindex="-1"></main>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <span id="footerBrand">章句 · 复习站</span>
+      <span id="footerNote">仅供学习交流 · 禁止商用 · 答案供复习参考</span>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="assets/site-config.js"></script>
+  <script src="modules/manifest.js"></script>
+  <script src="assets/app.js"></script>
+</body>
+</html>
